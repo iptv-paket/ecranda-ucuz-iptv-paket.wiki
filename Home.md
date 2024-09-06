@@ -1,0 +1,1 @@
+Ecranda [Ucuz IPTV Paketleri](https://www.ecranda.com/iptv-paketleri)
